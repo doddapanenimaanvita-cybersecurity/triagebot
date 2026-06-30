@@ -1,0 +1,39 @@
+==================================================
+ ID: alert-001
+ Time: 2026-06-22T08:14:32Z
+ Type: Suspicious Login
+ Source IP: 185.220.101.45
+ Hostname: WORKSTATION-04
+ User: jsmith
+ Severity: MEDIUM
+ Description: Multiple failed logins followed by success from unusual IP
+==================================================
+ ID: alert-002
+ Time: 2026-06-22T09:04:11Z
+ Type: Malware Hash Detected
+ Source IP: 10.0.0.22
+ Hostname: WORKSTATION-11
+ User: admin
+ Severity: HIGH
+ Description: Known malware hash found in temp directory
+==================================================
+ ID: alert-003
+ Time: 2026-06-2209:45:00Z
+ Type: Port Scan Detected
+ Source IP: 45.33.32.156
+ Hostname: FIREWALL-01
+ User: N/A
+ Severity: LOW
+ Description: Sequential port scan detected from external IP
+==================================================
+ ID: alert-004
+ Time: 2026-06-22T10:30:55Z
+ Type: Suspicious Login
+ Source IP: 91.108.4.200
+ Hostname: SERVER-DC01
+ User: administrator
+ Severity: HIGH
+ Description: Login attempt to domain controller from external IP
+==================================================
+
+Done. Parsed 4 alerts successfully.

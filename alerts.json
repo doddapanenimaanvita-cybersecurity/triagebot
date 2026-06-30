@@ -1,0 +1,91 @@
+[
+{"id": "alert-001",
+"timestamp": "2026-06-22T08:14:32Z",
+"type": "Suspicious Login",
+"src_ip": "185.220.101.45",
+"hostname": "WORKSTATION-04",
+"user": "jsmith",
+"severity": "medium",
+"description": "Multiple failed logins followed by success from unusual IP"
+},
+{
+"id": "alert-002",
+"timestamp": "2026-06-22T09:04:11Z",
+"type": "Malware Hash Detected",
+"src_ip": "10.0.0.22",
+"hostname": "WORKSTATION-11",
+"user": "admin",
+"severity": "high",
+"description": "Known malware hash found in temp directory"
+},
+{
+"id": "alert-003",
+"timestamp": "2026-06-2209:45:00Z",
+"type": "Port Scan Detected",
+"src_ip": "45.33.32.156",
+"hostname": "FIREWALL-01",
+"user": "N/A",
+"severity": "low",
+"description": "Sequential port scan detected from external IP"
+},
+{
+"id": "alert-004",
+"timestamp": "2026-06-22T10:30:55Z",
+"type": "Suspicious Login",
+"src_ip": "91.108.4.200",
+"hostname": "SERVER-DC01",
+"user": "administrator",
+"severity": "high",
+"description": "Login attempt to domain controller from external IP"
+},
+{
+"id": "alert-005",
+"timestamp": "2026-06-25T02:13:44Z",
+"type": "Malware Hash Detected",
+"src_ip": "185.220.191.67",
+"hostname": "SERVER-DC01",
+"user": "administrator",
+"severity": "high",
+"description": "Known ransomeware hash detected on domain controller in temp directory"
+},
+{
+"id": "alert-006",
+"timestamp": "2026-06-25T03:45:10Z",
+"type": "Malware Hash Detected",
+"src_ip": "194.165.16.11",
+"hostname": "WORKSTATION-02",
+"user": "gryan",
+"severity": "high",
+"description": "Malware hash matched against known botnet dropper on user workstation"
+},
+{
+"id": "alert-007",
+"timestamp": "2026-06-25T08:45:23Z",
+"type": "Port Scan Detected",
+"src_ip": "10.0.0.14",
+"hostname": "WORKSTATION-09",
+"user": "N/A",
+"severity": "low",
+"description": "Low frequency port scan from internal host, likely automated vulnerability scanner"
+},
+{
+"id": "alert-008",
+"timestamp": "2026-06-25T09:45:00Z",
+"type": "Port Scan Detected",
+"src_ip": "10.0.0.31",
+"hostname": "WORKSTATION-03",
+"user": "N/A",
+"severity": "low",
+"description": "Sequential port scan detected from internal IP. consistent with IT asset discovery tool"
+},
+{
+"id": "alert-009",
+"timestamp": "2026-06-25T11:35:20Z",
+"type": "Outbound Data Transfer",
+"src_ip": "10.0.0.88",
+"hostname": "WORKSTATION-12",
+"user": "meeran",
+"severity": "low",
+"description": "Slightly elevated outbound transfer within normal business hours. likely cloud backup"
+}
+]
